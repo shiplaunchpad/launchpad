@@ -128,11 +128,12 @@ and why launchpad made each choice it made.
 ## What launchpad sends
 
 <!-- launchpad:outbound:start — generated from outbound.ts; `npm run readme` rewrites it -->
-launchpad sends three things to us or our payment provider (the landing page and the privacy page print the same list):
+launchpad sends four things to us or our payment provider (the landing page and the privacy page print the same list):
 
 1. **An update check.** This happens at most once a day, and whenever you ask. It sends nothing about you. It reads one public file on our site, the list of releases, the same way a browser does.
 2. **A license check.** This happens when you activate your key, about once a day while you use launchpad, and when Claude opens one of its instructions. It sends your key to our license server, which passes it to the payment provider to confirm it, or to the payment provider directly when our server can't be reached. It also sends this computer's name and a short one-way code made from its id the same way when you activate, so you and support can tell which computers use the key. It sends your key, this computer's activation, a one-way code made from this computer's id and the version to our license server. Our license server sends launchpad, and each instruction Claude opens, only to the computer your key is on. Our license server keeps a one-way code made from your key with the version it ran each day, for 400 days, so we can see whether updates arrive. It never sends your code or your files.
 3. **launchpad's own usage analytics.** This happens only if you said yes, at the end of setting up a project. It sends anonymous usage analytics about launchpad to our license server. They list the stacks launchpad found and the checklist items that worked. They never contain your code, names or paths. You can turn them off again whenever you like. In Claude Code, ask Claude to turn them off.
+4. **Feedback you send us.** This happens when you open Send launchpad feedback in Mission Control. launchpad reads from our license server whether you have confirmed an email. Pressing Send sends the message you typed, your version of launchpad and your operating system to our license server. launchpad sends your email only if you enter one, so we can confirm the address with a code. launchpad also sends this computer's sign-in with our license server and a one-way code made from this computer's id, so that only a computer running launchpad can send feedback. launchpad never sends your code, file names or project names.
 <!-- launchpad:outbound:end -->
 
 What launchpad sends to your own accounts when you ask it to act (GitHub, your host, your stores) is your data going

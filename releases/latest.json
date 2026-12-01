@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.37",
-  "published": "2026-11-25",
-  "summary": "Mission Control stays on, comes back with any launchpad command, and always has a way to enter your key.",
+  "version": "0.1.38",
+  "published": "2026-11-30",
+  "summary": "Ship your changes from Mission Control, and see visitors, crashes and feedback for each app.",
   "notes": [
-    "Mission Control stays on after Claude Code closes, and every launchpad command brings it back.",
-    "Already bought launchpad? Mission Control has an Activate link in its top bar.",
-    "Mission Control's windows now come one after another instead of waiting for your next visit.",
-    "Onboarding skips steps it already finished and keeps the email you typed in the chat.",
-    "Fixes for a second app on the free build, offline messages and the header on smaller windows."
+    "Ship changes saves your work, waits for the checks and goes live on your Approve.",
+    "On Vercel, Mission Control says Live only after Vercel serves the new version, and Roll back is there for 15 minutes.",
+    "Mission Control has a new look, a tour of the page, and a Live & builds section for each app.",
+    "Analytics, crashes and feedback for each app now show in Mission Control.",
+    "Send launchpad feedback from Mission Control. Problem reports say which commands ran and where they stopped."
   ],
   "minimum": "0.1.22",
   "criticalBelow": "0.1.22",
   "channels": {
     "release": {
-      "version": "0.1.37",
-      "published": "2026-11-25",
-      "summary": "Mission Control stays on, comes back with any launchpad command, and always has a way to enter your key.",
+      "version": "0.1.38",
+      "published": "2026-11-30",
+      "summary": "Ship your changes from Mission Control, and see visitors, crashes and feedback for each app.",
       "notes": [
-        "Mission Control stays on after Claude Code closes, and every launchpad command brings it back.",
-        "Already bought launchpad? Mission Control has an Activate link in its top bar.",
-        "Mission Control's windows now come one after another instead of waiting for your next visit.",
-        "Onboarding skips steps it already finished and keeps the email you typed in the chat.",
-        "Fixes for a second app on the free build, offline messages and the header on smaller windows."
+        "Ship changes saves your work, waits for the checks and goes live on your Approve.",
+        "On Vercel, Mission Control says Live only after Vercel serves the new version, and Roll back is there for 15 minutes.",
+        "Mission Control has a new look, a tour of the page, and a Live & builds section for each app.",
+        "Analytics, crashes and feedback for each app now show in Mission Control.",
+        "Send launchpad feedback from Mission Control. Problem reports say which commands ran and where they stopped."
       ],
       "minimum": "0.1.22"
     },

@@ -1,6 +1,6 @@
 ---
 name: release
-description: Ship a new version of a launchpad-managed app — bump the version, commit, and trigger the right pipeline for that surface (macOS DMG, iOS TestFlight/App Store, Android to Firebase, web, static site). Use when the user wants to release, ship, publish, or cut a new version.
+description: Ship a change or a new version of a launchpad-managed app. A change (a typo, a fix, a feature) goes out with `ship` — save, catch up, check, go live, launchpad doing the git — and is never a new version; a new version (bump, tag and the right pipeline per surface — macOS DMG, iOS TestFlight/App Store, Android to Firebase, web, static site) only when they ask for one. Use when the user says "deploy this change", "deploy this", "ship my changes", "push it live" or "put it out", or wants to release, publish, or cut a new version.
 allowed-tools:
   - 'Bash(node "${CLAUDE_PLUGIN_ROOT}/dist/launchpad.mjs" status *)'
   - 'Bash(node "${CLAUDE_PLUGIN_ROOT}/dist/launchpad.mjs" guide *)'
