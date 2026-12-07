@@ -1,28 +1,26 @@
 {
   "schema": 1,
-  "version": "0.1.38",
-  "published": "2026-11-30",
-  "summary": "Ship your changes from Mission Control, and see visitors, crashes and feedback for each app.",
+  "version": "0.1.39",
+  "published": "2026-12-07",
+  "summary": "Your free first build now puts every part of your app live, iPhone and Android apps included.",
   "notes": [
-    "Ship changes saves your work, waits for the checks and goes live on your Approve.",
-    "On Vercel, Mission Control says Live only after Vercel serves the new version, and Roll back is there for 15 minutes.",
-    "Mission Control has a new look, a tour of the page, and a Live & builds section for each app.",
-    "Analytics, crashes and feedback for each app now show in Mission Control.",
-    "Send launchpad feedback from Mission Control. Problem reports say which commands ran and where they stopped."
+    "The free first build puts each part of your app live once: the web app, the backend, and iPhone and Android builds for testers.",
+    "iPhone and Android apps on the free build are built on your Mac, with no setup on GitHub.",
+    "launchpad reads where your server already runs and keeps it there, instead of asking.",
+    "Bug fixes and improvements to Mission Control and the free first build."
   ],
   "minimum": "0.1.22",
   "criticalBelow": "0.1.22",
   "channels": {
     "release": {
-      "version": "0.1.38",
-      "published": "2026-11-30",
-      "summary": "Ship your changes from Mission Control, and see visitors, crashes and feedback for each app.",
+      "version": "0.1.39",
+      "published": "2026-12-07",
+      "summary": "Your free first build now puts every part of your app live, iPhone and Android apps included.",
       "notes": [
-        "Ship changes saves your work, waits for the checks and goes live on your Approve.",
-        "On Vercel, Mission Control says Live only after Vercel serves the new version, and Roll back is there for 15 minutes.",
-        "Mission Control has a new look, a tour of the page, and a Live & builds section for each app.",
-        "Analytics, crashes and feedback for each app now show in Mission Control.",
-        "Send launchpad feedback from Mission Control. Problem reports say which commands ran and where they stopped."
+        "The free first build puts each part of your app live once: the web app, the backend, and iPhone and Android builds for testers.",
+        "iPhone and Android apps on the free build are built on your Mac, with no setup on GitHub.",
+        "launchpad reads where your server already runs and keeps it there, instead of asking.",
+        "Bug fixes and improvements to Mission Control and the free first build."
       ],
       "minimum": "0.1.22"
     },
