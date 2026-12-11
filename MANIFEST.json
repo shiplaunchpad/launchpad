@@ -1,12 +1,12 @@
 {
-  "version": "0.1.39",
+  "version": "0.1.40",
   "channel": "release",
   "files": 16,
-  "built": "2026-12-07T16:34:09.735Z",
+  "built": "2026-12-11T21:48:10.063Z",
   "bundle": {
     "path": "plugins/launchpad/dist/launchpad.mjs",
     "bytes": 81502,
-    "sha256": "0d589470591678b2fd6d9eb2d728ee5c05e6ad9e1802ab6dedc5ce170ed1b993"
+    "sha256": "47b4bca2b38372968d5ef724cc8f5c603cf150e0658ca559593f6319aa474399"
   },
   "pack": {
     "signing": "release",

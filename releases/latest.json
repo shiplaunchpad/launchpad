@@ -1,26 +1,22 @@
 {
   "schema": 1,
-  "version": "0.1.39",
-  "published": "2026-12-07",
-  "summary": "Your free first build now puts every part of your app live, iPhone and Android apps included.",
+  "version": "0.1.40",
+  "published": "2026-12-11",
+  "summary": "Shipping a change no longer gets stuck waiting for a GitHub check that never starts.",
   "notes": [
-    "The free first build puts each part of your app live once: the web app, the backend, and iPhone and Android builds for testers.",
-    "iPhone and Android apps on the free build are built on your Mac, with no setup on GitHub.",
-    "launchpad reads where your server already runs and keeps it there, instead of asking.",
-    "Bug fixes and improvements to Mission Control and the free first build."
+    "Shipping a change no longer waits for a GitHub check your workflow skips for the files you changed.",
+    "Bug fixes and improvements to backend setup."
   ],
   "minimum": "0.1.22",
   "criticalBelow": "0.1.22",
   "channels": {
     "release": {
-      "version": "0.1.39",
-      "published": "2026-12-07",
-      "summary": "Your free first build now puts every part of your app live, iPhone and Android apps included.",
+      "version": "0.1.40",
+      "published": "2026-12-11",
+      "summary": "Shipping a change no longer gets stuck waiting for a GitHub check that never starts.",
       "notes": [
-        "The free first build puts each part of your app live once: the web app, the backend, and iPhone and Android builds for testers.",
-        "iPhone and Android apps on the free build are built on your Mac, with no setup on GitHub.",
-        "launchpad reads where your server already runs and keeps it there, instead of asking.",
-        "Bug fixes and improvements to Mission Control and the free first build."
+        "Shipping a change no longer waits for a GitHub check your workflow skips for the files you changed.",
+        "Bug fixes and improvements to backend setup."
       ],
       "minimum": "0.1.22"
     },

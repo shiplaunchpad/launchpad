@@ -7,6 +7,10 @@ using industry standards: builds in the cloud, signing, a release channel, keys 
 analytics, uptime alerts and the store paperwork. Mission Control, a dashboard on your own machine, shows every
 project, its progress and its next step.
 
+<!-- launchpad:offer:start — generated from product.ts; `npm run readme` rewrites it -->
+**Your first build is free.** Install it, run one command in your app's folder, and launchpad puts every part of that app live, iPhone and Android apps included. Then it's $49 once when you're ready to ship the rest.
+<!-- launchpad:offer:end -->
+
 - **One payment.** $49 once for the first 1,000 buyers, then $129. No subscription.
   All 1.x updates are included; 2.0 is a paid upgrade, discounted for owners.
 - **Runs on your Claude subscription.** Onboarding a project usually fits well under one 5-hour session limit.
@@ -75,23 +79,17 @@ Or type `/plugins` in the panel, add `shiplaunchpad/launchpad` on the Marketplac
 launchpad on the Plugins tab. In the Claude desktop app, or when neither shows up, run the two terminal lines above:
 every Claude Code you use on this computer then has launchpad.
 
-Installing costs nothing, and nothing runs until you
-activate a key. Installed inside Claude Code, the `/launchpad:` commands work at once. Installed from a terminal while
+Installed inside Claude Code, the `/launchpad:` commands work at once. Installed from a terminal while
 Claude Code is open, type `/reload-plugins` in Claude Code first.
 
 Claude Code warns you to trust a plugin before you install it. launchpad is published by its author on GitHub at
 `shiplaunchpad/launchpad`. After you activate, everything it runs is in plain files on your machine (see
 [What launchpad stores on your computer](#what-launchpad-stores-on-your-computer)), so you can read every one of them.
 
-## Activate and start
+<!-- launchpad:start:start — generated from product.ts; `npm run readme` rewrites it -->
+## Start: your first build is free
 
-Buy a key on [shiplaunchpad.com](https://shiplaunchpad.com). It arrives in your receipt email. Then, in Claude Code:
-
-```
-/launchpad:license <your key>
-```
-
-You see `Unlocked: launchpad <version> pack installed.` Open Claude Code in the repository you want to ship and run:
+Installing costs nothing, and you need no key to start. Open Claude Code in the repository you want to ship and run:
 
 ```
 /launchpad:onboard
@@ -99,6 +97,21 @@ You see `Unlocked: launchpad <version> pack installed.` Open Claude Code in the 
 
 launchpad reads the repository, asks the few questions it cannot answer itself, and tells you what it will write
 before it writes anything. To look first and change nothing, run `/launchpad:status`.
+
+Your first build is free: launchpad puts every part of one app live once, from your computer, and Mission Control
+shows what is left before it is ready for real users.
+
+## Activate a key
+
+When you're ready to ship the rest, buy a key on [shiplaunchpad.com](https://shiplaunchpad.com): $49 once, for
+unlimited apps. It arrives in your receipt email. Then, in Claude Code:
+
+```
+/launchpad:license <your key>
+```
+
+You see `Unlocked: launchpad <version> pack installed.` Run `/launchpad:onboard` again in your repository.
+<!-- launchpad:start:end -->
 
 A key works on two machines. `/launchpad:license deactivate` frees its seat on a machine you no longer use. A key
 that has been checked once keeps working offline for up to 30 days at a time; then launchpad needs to reach its
