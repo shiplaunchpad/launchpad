@@ -1,24 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.41",
-  "published": "2026-12-15",
-  "summary": "Storing an Android upload key, an Apple certificate or a Google service account now works on a Mac.",
+  "version": "0.1.42",
+  "published": "2026-12-20",
+  "summary": "The readiness checks catch more problems before you launch, and launchpad is more careful with your files and keys.",
   "notes": [
-    "On a Mac, long keys (an Android upload key, an Apple certificate, a Google service account) store whole instead of failing.",
+    "The readiness checklist catches more security problems before you launch.",
+    "Saving and going live check your files for keys first.",
     "Bug fixes and improvements to the free first build.",
-    "Bug fixes and improvements to Mission Control."
+    "Bug fixes and improvements to overnight tasks.",
+    "Mission Control opens faster after a restart."
   ],
   "minimum": "0.1.22",
   "criticalBelow": "0.1.22",
   "channels": {
     "release": {
-      "version": "0.1.41",
-      "published": "2026-12-15",
-      "summary": "Storing an Android upload key, an Apple certificate or a Google service account now works on a Mac.",
+      "version": "0.1.42",
+      "published": "2026-12-20",
+      "summary": "The readiness checks catch more problems before you launch, and launchpad is more careful with your files and keys.",
       "notes": [
-        "On a Mac, long keys (an Android upload key, an Apple certificate, a Google service account) store whole instead of failing.",
+        "The readiness checklist catches more security problems before you launch.",
+        "Saving and going live check your files for keys first.",
         "Bug fixes and improvements to the free first build.",
-        "Bug fixes and improvements to Mission Control."
+        "Bug fixes and improvements to overnight tasks.",
+        "Mission Control opens faster after a restart."
       ],
       "minimum": "0.1.22"
     },
