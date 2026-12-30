@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.42",
-  "published": "2026-12-20",
-  "summary": "The readiness checks catch more problems before you launch, and launchpad is more careful with your files and keys.",
+  "version": "0.1.43",
+  "published": "2026-12-30",
+  "summary": "Your first app goes live on more kinds of projects, and launchpad is more careful about which files it puts online.",
   "notes": [
-    "The readiness checklist catches more security problems before you launch.",
-    "Saving and going live check your files for keys first.",
-    "Bug fixes and improvements to the free first build.",
-    "Bug fixes and improvements to overnight tasks.",
-    "Mission Control opens faster after a restart."
+    "Going live on Vercel works on a computer that has never signed in to Vercel.",
+    "Putting a plain HTML site online leaves out private files like database dumps. If you put one online before, update and put it online again.",
+    "A web app that's missing its settings on Vercel gets a to-do for them.",
+    "Activating your key twice by accident no longer uses up a second computer.",
+    "Stopping a phone build halfway cleans up its signing files."
   ],
   "minimum": "0.1.22",
   "criticalBelow": "0.1.22",
   "channels": {
     "release": {
-      "version": "0.1.42",
-      "published": "2026-12-20",
-      "summary": "The readiness checks catch more problems before you launch, and launchpad is more careful with your files and keys.",
+      "version": "0.1.43",
+      "published": "2026-12-30",
+      "summary": "Your first app goes live on more kinds of projects, and launchpad is more careful about which files it puts online.",
       "notes": [
-        "The readiness checklist catches more security problems before you launch.",
-        "Saving and going live check your files for keys first.",
-        "Bug fixes and improvements to the free first build.",
-        "Bug fixes and improvements to overnight tasks.",
-        "Mission Control opens faster after a restart."
+        "Going live on Vercel works on a computer that has never signed in to Vercel.",
+        "Putting a plain HTML site online leaves out private files like database dumps. If you put one online before, update and put it online again.",
+        "A web app that's missing its settings on Vercel gets a to-do for them.",
+        "Activating your key twice by accident no longer uses up a second computer.",
+        "Stopping a phone build halfway cleans up its signing files."
       ],
       "minimum": "0.1.22"
     },
